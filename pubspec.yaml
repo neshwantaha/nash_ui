@@ -2,20 +2,20 @@ name: nash_ui
 description: >-
   A modern, scalable Flutter Design System built with Material 3,
   providing design tokens, themes, responsive framework, animations, widgets, and templates.
-version: 2.11.11
+version: 3.0.0
 homepage: https://pub.dev/packages/nash_ui
 repository: https://github.com/neshwantaha/nash_ui
 issue_tracker: https://github.com/neshwantaha/nash_ui/issues
 documentation: https://pub.dev/documentation/nash_ui/latest/
 
 environment:
-  sdk: ">=3.5.0 <4.0.0"
-  flutter: ">=3.27.0"
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  google_fonts: ^8.1.0
+  google_fonts: ^9.0.0
   intl: ^0.20.3
   web: ">=0.5.1 <2.0.0"
 

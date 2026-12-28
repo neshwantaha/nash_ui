@@ -2,7 +2,7 @@
 
 [![pub package](https://img.shields.io/pub/v/nash_ui.svg)](https://pub.dev/packages/nash_ui)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
-[![Flutter](https://img.shields.io/badge/Flutter-%3E%3D3.27.0-02569B?logo=flutter)](https://flutter.dev)
+[![Flutter](https://img.shields.io/badge/Flutter-%3E%3D3.47.0-02569B?logo=flutter)](https://flutter.dev)
 
 A modern, scalable, production-ready **Flutter Design System** built on **Material 3**.
 

@@ -19,7 +19,11 @@ class _DirectionFont {
     if (family == null || source == _FontSource.system) return base;
     if (source == _FontSource.google) {
       try {
-        return GoogleFonts.getTextTheme(family!, base);
+        final googleFont = GoogleFonts.getFont(family!);
+        return base.apply(
+          fontFamily: googleFont.fontFamily,
+          fontFamilyFallback: googleFont.fontFamilyFallback,
+        );
       } catch (_) {
         return base;
       }
@@ -74,11 +78,7 @@ class _DirectionFont {
 typedef NashFontConfig = FontConfig;
 
 class FontConfig {
-  const FontConfig._({
-    required _DirectionFont ltr,
-    required _DirectionFont rtl,
-  })  : _ltr = ltr,
-        _rtl = rtl;
+  const FontConfig._({required this._ltr, required this._rtl});
 
   /// Both LTR and RTL fonts loaded from **Google Fonts**.
   ///

@@ -163,7 +163,12 @@ abstract final class ThemeBuilder {
 
   static TextTheme _buildTextTheme(String fontFamily, ColorScheme scheme) {
     try {
-      return GoogleFonts.getTextTheme(fontFamily);
+      final base = ThemeData.light().textTheme;
+      final googleFont = GoogleFonts.getFont(fontFamily);
+      return base.apply(
+        fontFamily: googleFont.fontFamily,
+        fontFamilyFallback: googleFont.fontFamilyFallback,
+      );
     } catch (_) {
       return ThemeData(colorScheme: scheme).textTheme;
     }

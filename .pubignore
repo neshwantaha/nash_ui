@@ -14,3 +14,6 @@ example/.dart_tool/
 example/.flutter-plugins-dependencies
 example/.metadata
 example/*.iml
+AGENTS.md
+example/AGENTS.md
+example/android/.settings/

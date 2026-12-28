@@ -6,6 +6,14 @@ in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2026-12-28
+
+### Breaking
+- Raised the minimum supported SDK to Dart 3.13 and Flutter 3.47.
+
+### Changed
+- Updated `google_fonts` to 9.0.0 and adapted typography integration to its current Material UI types.
+
 ## [2.11.11] - 2026-09-06
 
 ### Maintenance
